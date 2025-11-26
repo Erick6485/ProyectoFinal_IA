@@ -1,0 +1,5 @@
+﻿numero,fecha,hora,fecha_hora_completa,texto_placa,confianza_ocr,confianza_porcentaje,confianza_deteccion,bbox_x1,bbox_y1,bbox_x2,bbox_y2,imagen_path,valores_individuales
+1,2025-11-24,15:49:18,2025-11-24 15:49:18,JIUT7ù,0.42016625755100095,42,0.5289335250854492,506,214,546,233,resultados/placas/placa_20251124_154918_897804.jpg,"[{'texto': 'JIUT7ù', 'confianza': np.float64(0.42016625755100095)}]"
+2,2025-11-24,15:49:22,2025-11-24 15:49:22,JIU77,0.48577962753076853,48,0.6534090638160706,561,215,608,239,resultados/placas/placa_20251124_154922_242791.jpg,"[{'texto': 'JIU77', 'confianza': np.float64(0.48577962753076853)}]"
+3,2025-11-24,15:49:26,2025-11-24 15:49:26,UiU 770,0.46503714407925145,46,0.8175722360610962,675,222,732,252,resultados/placas/placa_20251124_154926_055979.jpg,"[{'texto': 'UiU 770', 'confianza': np.float64(0.46503714407925145)}]"
+4,2025-11-24,15:49:30,2025-11-24 15:49:30,"JiU,770",0.4957743465124474,49,0.8451404571533203,874,230,939,268,resultados/placas/placa_20251124_154930_593860.jpg,"[{'texto': 'JiU,770', 'confianza': np.float64(0.4957743465124474)}]"

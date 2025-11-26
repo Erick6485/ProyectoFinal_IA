@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 01:14:23",
+    "total_detecciones": 1,
+    "frames_procesados": 1336,
+    "video_source": "0"
+  },
+  "detecciones": [
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "01:12:40",
+      "fecha_hora_completa": "2025-11-25 01:12:40",
+      "texto_placa": "123 IUS",
+      "confianza_ocr": 0.7014299401864028,
+      "confianza_porcentaje": 70,
+      "confianza_deteccion": 0.5263853073120117,
+      "bbox_x1": 234,
+      "bbox_y1": 379,
+      "bbox_x2": 475,
+      "bbox_y2": 480,
+      "imagen_path": "resultados/placas/placa_20251125_011240_754027.jpg",
+      "valores_individuales": [
+        {
+          "texto": "123",
+          "confianza": 0.9988028762027331
+        },
+        {
+          "texto": "IUS",
+          "confianza": 0.4040570041700724
+        }
+      ]
+    }
+  ],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "01:12:32",
+      "fecha_hora_completa": "2025-11-25 01:12:32",
+      "texto_placa": "VUS 123 11 MUS 123 49 VUS 123",
+      "confianza_ocr": 0.6568841970951877,
+      "confianza_porcentaje": 65,
+      "confianza_deteccion": 0.649078369140625,
+      "bbox_x1": 256,
+      "bbox_y1": 320,
+      "bbox_x2": 500,
+      "bbox_y2": 438,
+      "imagen_path": "resultados/placas/placa_20251125_011232_768579.jpg",
+      "valores_individuales": [
+        {
+          "texto": "VUS 123",
+          "confianza": 0.8229986737374102
+        },
+        {
+          "texto": "11",
+          "confianza": 0.3130238109449489
+        },
+        {
+          "texto": "MUS 123",
+          "confianza": 0.7010049375318926
+        },
+        {
+          "texto": "49",
+          "confianza": 0.4499925437399525
+        },
+        {
+          "texto": "VUS 123",
+          "confianza": 0.9974010195217344
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "01:12:40",
+      "fecha_hora_completa": "2025-11-25 01:12:40",
+      "texto_placa": "123 IUS",
+      "confianza_ocr": 0.7014299401864028,
+      "confianza_porcentaje": 70,
+      "confianza_deteccion": 0.5263853073120117,
+      "bbox_x1": 234,
+      "bbox_y1": 379,
+      "bbox_x2": 475,
+      "bbox_y2": 480,
+      "imagen_path": "resultados/placas/placa_20251125_011240_754027.jpg",
+      "valores_individuales": [
+        {
+          "texto": "123",
+          "confianza": 0.9988028762027331
+        },
+        {
+          "texto": "IUS",
+          "confianza": 0.4040570041700724
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "01:13:25",
+      "fecha_hora_completa": "2025-11-25 01:13:25",
+      "texto_placa": "VUS123 123 VUS 123",
+      "confianza_ocr": 0.8497444120563976,
+      "confianza_porcentaje": 84,
+      "confianza_deteccion": 0.7474852800369263,
+      "bbox_x1": 197,
+      "bbox_y1": 356,
+      "bbox_x2": 528,
+      "bbox_y2": 480,
+      "imagen_path": "resultados/placas/placa_20251125_011325_686172.jpg",
+      "valores_individuales": [
+        {
+          "texto": "VUS123",
+          "confianza": 0.9812128893072287
+        },
+        {
+          "texto": "123",
+          "confianza": 0.9508355589974252
+        },
+        {
+          "texto": "VUS 123",
+          "confianza": 0.6171847878645388
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 3,
+    "fecha": "2025-11-25",
+    "hora": "01:13:25",
+    "fecha_hora_completa": "2025-11-25 01:13:25",
+    "texto_placa": "VUS123 123 VUS 123",
+    "confianza_ocr": 0.8497444120563976,
+    "confianza_porcentaje": 84,
+    "confianza_deteccion": 0.7474852800369263,
+    "bbox_x1": 197,
+    "bbox_y1": 356,
+    "bbox_x2": 528,
+    "bbox_y2": 480,
+    "imagen_path": "resultados/placas/placa_20251125_011325_686172.jpg",
+    "valores_individuales": [
+      {
+        "texto": "VUS123",
+        "confianza": 0.9812128893072287
+      },
+      {
+        "texto": "123",
+        "confianza": 0.9508355589974252
+      },
+      {
+        "texto": "VUS 123",
+        "confianza": 0.6171847878645388
+      }
+    ]
+  }
+}

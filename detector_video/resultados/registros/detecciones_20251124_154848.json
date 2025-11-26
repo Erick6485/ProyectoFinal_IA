@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-24 15:49:46",
+    "total_detecciones": 1,
+    "frames_procesados": 238,
+    "video_source": "C:\\Users\\diego\\OneDrive\\Escritorio\\UNI\\semestre 7\\Inteligencia Artificial\\Dectección de placas\\detector_video\\resultados\\videos_procesados\\output_20251124_012027.mp4"
+  },
+  "detecciones": [
+    {
+      "numero": 3,
+      "fecha": "2025-11-24",
+      "hora": "15:49:26",
+      "fecha_hora_completa": "2025-11-24 15:49:26",
+      "texto_placa": "UiU 770",
+      "confianza_ocr": 0.46503714407925145,
+      "confianza_porcentaje": 46,
+      "confianza_deteccion": 0.8175722360610962,
+      "bbox_x1": 675,
+      "bbox_y1": 222,
+      "bbox_x2": 732,
+      "bbox_y2": 252,
+      "imagen_path": "resultados/placas/placa_20251124_154926_055979.jpg",
+      "valores_individuales": [
+        {
+          "texto": "UiU 770",
+          "confianza": 0.46503714407925145
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 4,
+    "fecha": "2025-11-24",
+    "hora": "15:49:30",
+    "fecha_hora_completa": "2025-11-24 15:49:30",
+    "texto_placa": "JiU,770",
+    "confianza_ocr": 0.4957743465124474,
+    "confianza_porcentaje": 49,
+    "confianza_deteccion": 0.8451404571533203,
+    "bbox_x1": 874,
+    "bbox_y1": 230,
+    "bbox_x2": 939,
+    "bbox_y2": 268,
+    "imagen_path": "resultados/placas/placa_20251124_154930_593860.jpg",
+    "valores_individuales": [
+      {
+        "texto": "JiU,770",
+        "confianza": 0.4957743465124474
+      }
+    ]
+  }
+}

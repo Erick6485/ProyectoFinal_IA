@@ -1,0 +1,5 @@
+﻿numero,fecha,hora,fecha_hora_completa,texto_placa,confianza_ocr,confianza_porcentaje,confianza_deteccion,bbox_x1,bbox_y1,bbox_x2,bbox_y2,imagen_path,valores_individuales
+1,2025-11-25,18:42:44,2025-11-25 18:42:44,HTB 86F,0.7743000785123658,77,0.7899618744850159,60,228,521,426,resultados/placas/placa_20251125_184244_076862.jpg,"[{'texto': 'HTB86F', 'confianza': np.float64(0.7743000785123658)}]"
+2,2025-11-25,18:42:49,2025-11-25 18:42:49,ATB 85F,0.9193920226038178,91,0.7962122559547424,87,199,526,407,resultados/placas/placa_20251125_184249_650340.jpg,"[{'texto': 'ATB85F', 'confianza': np.float64(0.9193920226038178)}]"
+3,2025-11-25,18:42:52,2025-11-25 18:42:52,HTB 85F,0.9504548554371595,95,0.7882410287857056,76,202,491,388,resultados/placas/placa_20251125_184252_711297.jpg,"[{'texto': 'HTB85F', 'confianza': np.float64(0.9504548554371595)}]"
+4,2025-11-25,18:42:55,2025-11-25 18:42:55,HTB P85,0.3850733868163764,38,0.7790734171867371,79,192,479,374,resultados/placas/placa_20251125_184255_497337.jpg,"[{'texto': 'HTBP85F', 'confianza': np.float64(0.3850733868163764)}]"

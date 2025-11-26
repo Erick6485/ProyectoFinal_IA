@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 01:17:44",
+    "total_detecciones": 1,
+    "frames_procesados": 238,
+    "video_source": "C:\\Users\\diego\\OneDrive\\Escritorio\\UNI\\semestre 7\\Inteligencia Artificial\\Dectección de placas\\detector_video\\resultados\\videos_procesados\\output_20251124_012027.mp4"
+  },
+  "detecciones": [
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "01:17:22",
+      "fecha_hora_completa": "2025-11-25 01:17:22",
+      "texto_placa": "UiU 770",
+      "confianza_ocr": 0.46503714407925145,
+      "confianza_porcentaje": 46,
+      "confianza_deteccion": 0.7958524823188782,
+      "bbox_x1": 675,
+      "bbox_y1": 222,
+      "bbox_x2": 732,
+      "bbox_y2": 252,
+      "imagen_path": "resultados/placas/placa_20251125_011722_226566.jpg",
+      "valores_individuales": [
+        {
+          "texto": "UiU 770",
+          "confianza": 0.46503714407925145
+        }
+      ]
+    }
+  ],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "01:17:18",
+      "fecha_hora_completa": "2025-11-25 01:17:18",
+      "texto_placa": "JIU77",
+      "confianza_ocr": 0.48577962753076853,
+      "confianza_porcentaje": 48,
+      "confianza_deteccion": 0.6159864664077759,
+      "bbox_x1": 561,
+      "bbox_y1": 215,
+      "bbox_x2": 608,
+      "bbox_y2": 239,
+      "imagen_path": "resultados/placas/placa_20251125_011718_023206.jpg",
+      "valores_individuales": [
+        {
+          "texto": "JIU77",
+          "confianza": 0.48577962753076853
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "01:17:22",
+      "fecha_hora_completa": "2025-11-25 01:17:22",
+      "texto_placa": "UiU 770",
+      "confianza_ocr": 0.46503714407925145,
+      "confianza_porcentaje": 46,
+      "confianza_deteccion": 0.7958524823188782,
+      "bbox_x1": 675,
+      "bbox_y1": 222,
+      "bbox_x2": 732,
+      "bbox_y2": 252,
+      "imagen_path": "resultados/placas/placa_20251125_011722_226566.jpg",
+      "valores_individuales": [
+        {
+          "texto": "UiU 770",
+          "confianza": 0.46503714407925145
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 1,
+    "fecha": "2025-11-25",
+    "hora": "01:17:18",
+    "fecha_hora_completa": "2025-11-25 01:17:18",
+    "texto_placa": "JIU77",
+    "confianza_ocr": 0.48577962753076853,
+    "confianza_porcentaje": 48,
+    "confianza_deteccion": 0.6159864664077759,
+    "bbox_x1": 561,
+    "bbox_y1": 215,
+    "bbox_x2": 608,
+    "bbox_y2": 239,
+    "imagen_path": "resultados/placas/placa_20251125_011718_023206.jpg",
+    "valores_individuales": [
+      {
+        "texto": "JIU77",
+        "confianza": 0.48577962753076853
+      }
+    ]
+  }
+}

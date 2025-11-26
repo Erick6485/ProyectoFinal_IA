@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 01:29:14",
+    "total_detecciones": 0,
+    "frames_procesados": 589,
+    "video_source": "0"
+  },
+  "detecciones": [],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "01:27:59",
+      "fecha_hora_completa": "2025-11-25 01:27:59",
+      "texto_placa": "VUS 122 VUS 127",
+      "confianza_ocr": 0.6144176924812847,
+      "confianza_porcentaje": 61,
+      "confianza_deteccion": 0.6991662979125977,
+      "bbox_x1": 218,
+      "bbox_y1": 241,
+      "bbox_x2": 550,
+      "bbox_y2": 398,
+      "imagen_path": "resultados/placas/placa_20251125_012759_973146.jpg",
+      "valores_individuales": [
+        {
+          "texto": "VUS 122",
+          "confianza": 0.712256796362384
+        },
+        {
+          "texto": "VUS 127",
+          "confianza": 0.5165785886001856
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 1,
+    "fecha": "2025-11-25",
+    "hora": "01:27:59",
+    "fecha_hora_completa": "2025-11-25 01:27:59",
+    "texto_placa": "VUS 122 VUS 127",
+    "confianza_ocr": 0.6144176924812847,
+    "confianza_porcentaje": 61,
+    "confianza_deteccion": 0.6991662979125977,
+    "bbox_x1": 218,
+    "bbox_y1": 241,
+    "bbox_x2": 550,
+    "bbox_y2": 398,
+    "imagen_path": "resultados/placas/placa_20251125_012759_973146.jpg",
+    "valores_individuales": [
+      {
+        "texto": "VUS 122",
+        "confianza": 0.712256796362384
+      },
+      {
+        "texto": "VUS 127",
+        "confianza": 0.5165785886001856
+      }
+    ]
+  }
+}

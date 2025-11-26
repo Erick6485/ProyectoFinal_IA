@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-24 15:52:13",
+    "total_detecciones": 0,
+    "frames_procesados": 295,
+    "video_source": "0"
+  },
+  "detecciones": [],
+  "mejor_deteccion": {
+    "numero": 1,
+    "fecha": "2025-11-24",
+    "hora": "15:51:21",
+    "fecha_hora_completa": "2025-11-24 15:51:21",
+    "texto_placa": "M6-650 DMG 650",
+    "confianza_ocr": 0.6299421569408282,
+    "confianza_porcentaje": 62,
+    "confianza_deteccion": 0.7949811220169067,
+    "bbox_x1": 76,
+    "bbox_y1": 236,
+    "bbox_x2": 430,
+    "bbox_y2": 420,
+    "imagen_path": "resultados/placas/placa_20251124_155121_059185.jpg",
+    "valores_individuales": [
+      {
+        "texto": "M6-650",
+        "confianza": 0.312290615287615
+      },
+      {
+        "texto": "DMG 650",
+        "confianza": 0.9475936985940415
+      }
+    ]
+  }
+}

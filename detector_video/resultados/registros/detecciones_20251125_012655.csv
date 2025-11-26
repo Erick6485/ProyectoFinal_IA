@@ -1,0 +1,2 @@
+﻿numero,fecha,hora,fecha_hora_completa,texto_placa,confianza_ocr,confianza_porcentaje,confianza_deteccion,bbox_x1,bbox_y1,bbox_x2,bbox_y2,imagen_path,valores_individuales
+1,2025-11-25,01:27:59,2025-11-25 01:27:59,VUS 122 VUS 127,0.6144176924812847,61,0.6991662979125977,218,241,550,398,resultados/placas/placa_20251125_012759_973146.jpg,"[{'texto': 'VUS 122', 'confianza': np.float64(0.712256796362384)}, {'texto': 'VUS 127', 'confianza': np.float64(0.5165785886001856)}]"

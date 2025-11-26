@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 01:01:53",
+    "total_detecciones": 3,
+    "frames_procesados": 1012,
+    "video_source": "0"
+  },
+  "detecciones": [
+    {
+      "numero": 5,
+      "fecha": "2025-11-25",
+      "hora": "01:01:02",
+      "fecha_hora_completa": "2025-11-25 01:01:02",
+      "texto_placa": "DMG 651",
+      "confianza_ocr": 0.3151246498980614,
+      "confianza_porcentaje": 31,
+      "confianza_deteccion": 0.6711801886558533,
+      "bbox_x1": 230,
+      "bbox_y1": 248,
+      "bbox_x2": 482,
+      "bbox_y2": 370,
+      "imagen_path": "resultados/placas/placa_20251125_010102_589452.jpg",
+      "valores_individuales": [
+        {
+          "texto": "DMG 651",
+          "confianza": 0.3151246498980614
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "fecha": "2025-11-25",
+      "hora": "01:01:38",
+      "fecha_hora_completa": "2025-11-25 01:01:38",
+      "texto_placa": "oMG 650",
+      "confianza_ocr": 0.43117037248744394,
+      "confianza_porcentaje": 43,
+      "confianza_deteccion": 0.8162592053413391,
+      "bbox_x1": 186,
+      "bbox_y1": 261,
+      "bbox_x2": 492,
+      "bbox_y2": 410,
+      "imagen_path": "resultados/placas/placa_20251125_010138_438224.jpg",
+      "valores_individuales": [
+        {
+          "texto": "oMG 650",
+          "confianza": 0.43117037248744394
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "fecha": "2025-11-25",
+      "hora": "01:01:49",
+      "fecha_hora_completa": "2025-11-25 01:01:49",
+      "texto_placa": "UMG 656",
+      "confianza_ocr": 0.3757941660006704,
+      "confianza_porcentaje": 37,
+      "confianza_deteccion": 0.7351300716400146,
+      "bbox_x1": 175,
+      "bbox_y1": 242,
+      "bbox_x2": 405,
+      "bbox_y2": 339,
+      "imagen_path": "resultados/placas/placa_20251125_010149_631043.jpg",
+      "valores_individuales": [
+        {
+          "texto": "UMG 656",
+          "confianza": 0.3757941660006704
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 4,
+    "fecha": "2025-11-25",
+    "hora": "01:00:46",
+    "fecha_hora_completa": "2025-11-25 01:00:46",
+    "texto_placa": "DMG 65",
+    "confianza_ocr": 0.6238470350049128,
+    "confianza_porcentaje": 62,
+    "confianza_deteccion": 0.8000674843788147,
+    "bbox_x1": 202,
+    "bbox_y1": 213,
+    "bbox_x2": 583,
+    "bbox_y2": 406,
+    "imagen_path": "resultados/placas/placa_20251125_010046_970924.jpg",
+    "valores_individuales": [
+      {
+        "texto": "DMG 65",
+        "confianza": 0.6238470350049128
+      }
+    ]
+  }
+}

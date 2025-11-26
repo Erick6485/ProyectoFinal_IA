@@ -1,0 +1,273 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 01:20:11",
+    "total_detecciones": 0,
+    "frames_procesados": 250,
+    "video_source": "C:\\Users\\diego\\OneDrive\\Escritorio\\UNI\\semestre 7\\Inteligencia Artificial\\Dectección de placas\\detector_video\\resultados\\videos_procesados\\output_20251124_074824.mp4"
+  },
+  "detecciones": [],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "01:18:13",
+      "fecha_hora_completa": "2025-11-25 01:18:13",
+      "texto_placa": "AARIL AmARI",
+      "confianza_ocr": 0.3848925557337526,
+      "confianza_porcentaje": 38,
+      "confianza_deteccion": 0.7771263122558594,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011813_555965.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AARIL",
+          "confianza": 0.3733962029338592
+        },
+        {
+          "texto": "AmARI",
+          "confianza": 0.3963889085336459
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "01:18:19",
+      "fecha_hora_completa": "2025-11-25 01:18:19",
+      "texto_placa": "AMARII AmARI",
+      "confianza_ocr": 0.39797175411675134,
+      "confianza_porcentaje": 39,
+      "confianza_deteccion": 0.8077667951583862,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011819_571640.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AMARII",
+          "confianza": 0.35373639898864745
+        },
+        {
+          "texto": "AmARI",
+          "confianza": 0.44220710924485523
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "01:18:27",
+      "fecha_hora_completa": "2025-11-25 01:18:27",
+      "texto_placa": "AMARII AMARI",
+      "confianza_ocr": 0.44198134551488233,
+      "confianza_porcentaje": 44,
+      "confianza_deteccion": 0.8545897006988525,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011827_859507.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AMARII",
+          "confianza": 0.3042934103154626
+        },
+        {
+          "texto": "AMARI",
+          "confianza": 0.5796692807143021
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2025-11-25",
+      "hora": "01:18:31",
+      "fecha_hora_completa": "2025-11-25 01:18:31",
+      "texto_placa": "AMARII AmARII AMARI",
+      "confianza_ocr": 0.48692312892157025,
+      "confianza_porcentaje": 48,
+      "confianza_deteccion": 0.8606063723564148,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011831_958531.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AMARII",
+          "confianza": 0.3042934103154626
+        },
+        {
+          "texto": "AmARII",
+          "confianza": 0.6099147877814827
+        },
+        {
+          "texto": "AMARI",
+          "confianza": 0.5465611886677655
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "fecha": "2025-11-25",
+      "hora": "01:18:42",
+      "fecha_hora_completa": "2025-11-25 01:18:42",
+      "texto_placa": "AMARII AMARII",
+      "confianza_ocr": 0.447252695061474,
+      "confianza_porcentaje": 44,
+      "confianza_deteccion": 0.864305853843689,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011842_500844.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AMARII",
+          "confianza": 0.5799794832675566
+        },
+        {
+          "texto": "AMARII",
+          "confianza": 0.31452590685539156
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "fecha": "2025-11-25",
+      "hora": "01:18:48",
+      "fecha_hora_completa": "2025-11-25 01:18:48",
+      "texto_placa": "AmARII AMARII",
+      "confianza_ocr": 0.4398285804643132,
+      "confianza_porcentaje": 43,
+      "confianza_deteccion": 0.8632022738456726,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011848_109231.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AmARII",
+          "confianza": 0.5670935724231971
+        },
+        {
+          "texto": "AMARII",
+          "confianza": 0.3125635885054293
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "fecha": "2025-11-25",
+      "hora": "01:19:11",
+      "fecha_hora_completa": "2025-11-25 01:19:11",
+      "texto_placa": "AmARII AMARI",
+      "confianza_ocr": 0.5587275913836888,
+      "confianza_porcentaje": 55,
+      "confianza_deteccion": 0.8640687465667725,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011911_593453.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AmARII",
+          "confianza": 0.5168741838905907
+        },
+        {
+          "texto": "AMARI",
+          "confianza": 0.6005809988767868
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "fecha": "2025-11-25",
+      "hora": "01:19:38",
+      "fecha_hora_completa": "2025-11-25 01:19:38",
+      "texto_placa": "AMARII AMARII AMARI",
+      "confianza_ocr": 0.39066762903395275,
+      "confianza_porcentaje": 39,
+      "confianza_deteccion": 0.8588517904281616,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011938_672961.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AMARII",
+          "confianza": 0.3042934103154626
+        },
+        {
+          "texto": "AMARII",
+          "confianza": 0.33407989111421127
+        },
+        {
+          "texto": "AMARI",
+          "confianza": 0.5336295856721844
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "fecha": "2025-11-25",
+      "hora": "01:19:43",
+      "fecha_hora_completa": "2025-11-25 01:19:43",
+      "texto_placa": "AMARII AMARII AMARII",
+      "confianza_ocr": 0.38366005631749395,
+      "confianza_porcentaje": 38,
+      "confianza_deteccion": 0.8632372617721558,
+      "bbox_x1": 168,
+      "bbox_y1": 46,
+      "bbox_x2": 224,
+      "bbox_y2": 62,
+      "imagen_path": "resultados/placas/placa_20251125_011943_188057.jpg",
+      "valores_individuales": [
+        {
+          "texto": "AMARII",
+          "confianza": 0.3042934103154626
+        },
+        {
+          "texto": "AMARII",
+          "confianza": 0.4955020725121177
+        },
+        {
+          "texto": "AMARII",
+          "confianza": 0.35118468612490167
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 7,
+    "fecha": "2025-11-25",
+    "hora": "01:19:11",
+    "fecha_hora_completa": "2025-11-25 01:19:11",
+    "texto_placa": "AmARII AMARI",
+    "confianza_ocr": 0.5587275913836888,
+    "confianza_porcentaje": 55,
+    "confianza_deteccion": 0.8640687465667725,
+    "bbox_x1": 168,
+    "bbox_y1": 46,
+    "bbox_x2": 224,
+    "bbox_y2": 62,
+    "imagen_path": "resultados/placas/placa_20251125_011911_593453.jpg",
+    "valores_individuales": [
+      {
+        "texto": "AmARII",
+        "confianza": 0.5168741838905907
+      },
+      {
+        "texto": "AMARI",
+        "confianza": 0.6005809988767868
+      }
+    ]
+  }
+}

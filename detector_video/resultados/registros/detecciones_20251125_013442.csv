@@ -1,0 +1,3 @@
+﻿numero,fecha,hora,fecha_hora_completa,texto_placa,confianza_ocr,confianza_porcentaje,confianza_deteccion,bbox_x1,bbox_y1,bbox_x2,bbox_y2,imagen_path,valores_individuales
+1,2025-11-25,01:35:31,2025-11-25 01:35:31,JIVT,0.26142770051956177,26,0.6159864664077759,561,215,608,239,resultados/placas/placa_20251125_013531_671421.jpg,"[{'texto': 'JIVT', 'confianza': np.float64(0.26142770051956177)}]"
+2,2025-11-25,01:35:35,2025-11-25 01:35:35,01779,0.531864641082552,53,0.7958524823188782,675,222,732,252,resultados/placas/placa_20251125_013535_390285.jpg,"[{'texto': '01779', 'confianza': np.float64(0.531864641082552)}]"

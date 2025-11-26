@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-24 19:19:50",
+    "total_detecciones": 0,
+    "frames_procesados": 830,
+    "video_source": "0"
+  },
+  "detecciones": [],
+  "mejor_deteccion": {
+    "numero": 5,
+    "fecha": "2025-11-24",
+    "hora": "19:19:03",
+    "fecha_hora_completa": "2025-11-24 19:19:03",
+    "texto_placa": "CEEOIS CEE 015",
+    "confianza_ocr": 0.7480516673035099,
+    "confianza_porcentaje": 74,
+    "confianza_deteccion": 0.7858343124389648,
+    "bbox_x1": 220,
+    "bbox_y1": 204,
+    "bbox_x2": 474,
+    "bbox_y2": 299,
+    "imagen_path": "resultados/placas/placa_20251124_191903_492436.jpg",
+    "valores_individuales": [
+      {
+        "texto": "CEEOIS",
+        "confianza": 0.5121434671761058
+      },
+      {
+        "texto": "CEE 015",
+        "confianza": 0.983959867430914
+      }
+    ]
+  }
+}

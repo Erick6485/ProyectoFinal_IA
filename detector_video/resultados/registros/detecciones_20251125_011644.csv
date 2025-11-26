@@ -1,0 +1,3 @@
+﻿numero,fecha,hora,fecha_hora_completa,texto_placa,confianza_ocr,confianza_porcentaje,confianza_deteccion,bbox_x1,bbox_y1,bbox_x2,bbox_y2,imagen_path,valores_individuales
+1,2025-11-25,01:17:18,2025-11-25 01:17:18,JIU77,0.48577962753076853,48,0.6159864664077759,561,215,608,239,resultados/placas/placa_20251125_011718_023206.jpg,"[{'texto': 'JIU77', 'confianza': np.float64(0.48577962753076853)}]"
+2,2025-11-25,01:17:22,2025-11-25 01:17:22,UiU 770,0.46503714407925145,46,0.7958524823188782,675,222,732,252,resultados/placas/placa_20251125_011722_226566.jpg,"[{'texto': 'UiU 770', 'confianza': np.float64(0.46503714407925145)}]"

@@ -1,0 +1,369 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 14:01:28",
+    "total_detecciones": 8,
+    "frames_procesados": 156,
+    "video_source": "0"
+  },
+  "detecciones": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "14:00:36",
+      "fecha_hora_completa": "2025-11-25 14:00:36",
+      "texto_placa": "FFF OI5",
+      "confianza_ocr": 0.31163281929287484,
+      "confianza_porcentaje": 31,
+      "confianza_deteccion": 0.8062100410461426,
+      "bbox_x1": 145,
+      "bbox_y1": 183,
+      "bbox_x2": 462,
+      "bbox_y2": 346,
+      "imagen_path": "resultados/placas/placa_20251125_140036_246926.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFFOI5",
+          "confianza": 0.31163281929287484
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "14:00:38",
+      "fecha_hora_completa": "2025-11-25 14:00:38",
+      "texto_placa": "FFF OIE",
+      "confianza_ocr": 0.5252873597130883,
+      "confianza_porcentaje": 52,
+      "confianza_deteccion": 0.7945045232772827,
+      "bbox_x1": 89,
+      "bbox_y1": 227,
+      "bbox_x2": 403,
+      "bbox_y2": 392,
+      "imagen_path": "resultados/placas/placa_20251125_140038_852175.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFFOIE",
+          "confianza": 0.5252873597130883
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "14:00:54",
+      "fecha_hora_completa": "2025-11-25 14:00:54",
+      "texto_placa": "CFF OTE",
+      "confianza_ocr": 0.42985593909188957,
+      "confianza_porcentaje": 42,
+      "confianza_deteccion": 0.8577228784561157,
+      "bbox_x1": 83,
+      "bbox_y1": 194,
+      "bbox_x2": 414,
+      "bbox_y2": 339,
+      "imagen_path": "resultados/placas/placa_20251125_140054_779474.jpg",
+      "valores_individuales": [
+        {
+          "texto": "CFFOTE",
+          "confianza": 0.42985593909188957
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2025-11-25",
+      "hora": "14:01:00",
+      "fecha_hora_completa": "2025-11-25 14:01:00",
+      "texto_placa": "CFE 115",
+      "confianza_ocr": 0.29210805485860003,
+      "confianza_porcentaje": 29,
+      "confianza_deteccion": 0.8259574174880981,
+      "bbox_x1": 51,
+      "bbox_y1": 198,
+      "bbox_x2": 400,
+      "bbox_y2": 371,
+      "imagen_path": "resultados/placas/placa_20251125_140100_270925.jpg",
+      "valores_individuales": [
+        {
+          "texto": "CFE115",
+          "confianza": 0.29210805485860003
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "fecha": "2025-11-25",
+      "hora": "14:01:08",
+      "fecha_hora_completa": "2025-11-25 14:01:08",
+      "texto_placa": "FFE OI5",
+      "confianza_ocr": 0.2530914013229079,
+      "confianza_porcentaje": 25,
+      "confianza_deteccion": 0.8639429807662964,
+      "bbox_x1": 25,
+      "bbox_y1": 191,
+      "bbox_x2": 402,
+      "bbox_y2": 380,
+      "imagen_path": "resultados/placas/placa_20251125_140108_421081.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFEOI5",
+          "confianza": 0.2530914013229079
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "fecha": "2025-11-25",
+      "hora": "14:01:21",
+      "fecha_hora_completa": "2025-11-25 14:01:21",
+      "texto_placa": "CEE 015",
+      "confianza_ocr": 0.8064948343480061,
+      "confianza_porcentaje": 80,
+      "confianza_deteccion": 0.8814557790756226,
+      "bbox_x1": 74,
+      "bbox_y1": 268,
+      "bbox_x2": 493,
+      "bbox_y2": 446,
+      "imagen_path": "resultados/placas/placa_20251125_140121_913212.jpg",
+      "valores_individuales": [
+        {
+          "texto": "CEE015",
+          "confianza": 0.8064948343480061
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "fecha": "2025-11-25",
+      "hora": "14:01:24",
+      "fecha_hora_completa": "2025-11-25 14:01:24",
+      "texto_placa": "FFE OTE",
+      "confianza_ocr": 0.41540617232710025,
+      "confianza_porcentaje": 41,
+      "confianza_deteccion": 0.8653144240379333,
+      "bbox_x1": 66,
+      "bbox_y1": 229,
+      "bbox_x2": 473,
+      "bbox_y2": 421,
+      "imagen_path": "resultados/placas/placa_20251125_140124_663196.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFEOTE",
+          "confianza": 0.41540617232710025
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "fecha": "2025-11-25",
+      "hora": "14:01:27",
+      "fecha_hora_completa": "2025-11-25 14:01:27",
+      "texto_placa": "FFE OIE",
+      "confianza_ocr": 0.3003598238874071,
+      "confianza_porcentaje": 30,
+      "confianza_deteccion": 0.8535904884338379,
+      "bbox_x1": 63,
+      "bbox_y1": 227,
+      "bbox_x2": 473,
+      "bbox_y2": 427,
+      "imagen_path": "resultados/placas/placa_20251125_140127_425009.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFEOIE",
+          "confianza": 0.3003598238874071
+        }
+      ]
+    }
+  ],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "14:00:36",
+      "fecha_hora_completa": "2025-11-25 14:00:36",
+      "texto_placa": "FFF OI5",
+      "confianza_ocr": 0.31163281929287484,
+      "confianza_porcentaje": 31,
+      "confianza_deteccion": 0.8062100410461426,
+      "bbox_x1": 145,
+      "bbox_y1": 183,
+      "bbox_x2": 462,
+      "bbox_y2": 346,
+      "imagen_path": "resultados/placas/placa_20251125_140036_246926.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFFOI5",
+          "confianza": 0.31163281929287484
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "14:00:38",
+      "fecha_hora_completa": "2025-11-25 14:00:38",
+      "texto_placa": "FFF OIE",
+      "confianza_ocr": 0.5252873597130883,
+      "confianza_porcentaje": 52,
+      "confianza_deteccion": 0.7945045232772827,
+      "bbox_x1": 89,
+      "bbox_y1": 227,
+      "bbox_x2": 403,
+      "bbox_y2": 392,
+      "imagen_path": "resultados/placas/placa_20251125_140038_852175.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFFOIE",
+          "confianza": 0.5252873597130883
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "14:00:54",
+      "fecha_hora_completa": "2025-11-25 14:00:54",
+      "texto_placa": "CFF OTE",
+      "confianza_ocr": 0.42985593909188957,
+      "confianza_porcentaje": 42,
+      "confianza_deteccion": 0.8577228784561157,
+      "bbox_x1": 83,
+      "bbox_y1": 194,
+      "bbox_x2": 414,
+      "bbox_y2": 339,
+      "imagen_path": "resultados/placas/placa_20251125_140054_779474.jpg",
+      "valores_individuales": [
+        {
+          "texto": "CFFOTE",
+          "confianza": 0.42985593909188957
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2025-11-25",
+      "hora": "14:01:00",
+      "fecha_hora_completa": "2025-11-25 14:01:00",
+      "texto_placa": "CFE 115",
+      "confianza_ocr": 0.29210805485860003,
+      "confianza_porcentaje": 29,
+      "confianza_deteccion": 0.8259574174880981,
+      "bbox_x1": 51,
+      "bbox_y1": 198,
+      "bbox_x2": 400,
+      "bbox_y2": 371,
+      "imagen_path": "resultados/placas/placa_20251125_140100_270925.jpg",
+      "valores_individuales": [
+        {
+          "texto": "CFE115",
+          "confianza": 0.29210805485860003
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "fecha": "2025-11-25",
+      "hora": "14:01:08",
+      "fecha_hora_completa": "2025-11-25 14:01:08",
+      "texto_placa": "FFE OI5",
+      "confianza_ocr": 0.2530914013229079,
+      "confianza_porcentaje": 25,
+      "confianza_deteccion": 0.8639429807662964,
+      "bbox_x1": 25,
+      "bbox_y1": 191,
+      "bbox_x2": 402,
+      "bbox_y2": 380,
+      "imagen_path": "resultados/placas/placa_20251125_140108_421081.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFEOI5",
+          "confianza": 0.2530914013229079
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "fecha": "2025-11-25",
+      "hora": "14:01:21",
+      "fecha_hora_completa": "2025-11-25 14:01:21",
+      "texto_placa": "CEE 015",
+      "confianza_ocr": 0.8064948343480061,
+      "confianza_porcentaje": 80,
+      "confianza_deteccion": 0.8814557790756226,
+      "bbox_x1": 74,
+      "bbox_y1": 268,
+      "bbox_x2": 493,
+      "bbox_y2": 446,
+      "imagen_path": "resultados/placas/placa_20251125_140121_913212.jpg",
+      "valores_individuales": [
+        {
+          "texto": "CEE015",
+          "confianza": 0.8064948343480061
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "fecha": "2025-11-25",
+      "hora": "14:01:24",
+      "fecha_hora_completa": "2025-11-25 14:01:24",
+      "texto_placa": "FFE OTE",
+      "confianza_ocr": 0.41540617232710025,
+      "confianza_porcentaje": 41,
+      "confianza_deteccion": 0.8653144240379333,
+      "bbox_x1": 66,
+      "bbox_y1": 229,
+      "bbox_x2": 473,
+      "bbox_y2": 421,
+      "imagen_path": "resultados/placas/placa_20251125_140124_663196.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFEOTE",
+          "confianza": 0.41540617232710025
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "fecha": "2025-11-25",
+      "hora": "14:01:27",
+      "fecha_hora_completa": "2025-11-25 14:01:27",
+      "texto_placa": "FFE OIE",
+      "confianza_ocr": 0.3003598238874071,
+      "confianza_porcentaje": 30,
+      "confianza_deteccion": 0.8535904884338379,
+      "bbox_x1": 63,
+      "bbox_y1": 227,
+      "bbox_x2": 473,
+      "bbox_y2": 427,
+      "imagen_path": "resultados/placas/placa_20251125_140127_425009.jpg",
+      "valores_individuales": [
+        {
+          "texto": "FFEOIE",
+          "confianza": 0.3003598238874071
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 6,
+    "fecha": "2025-11-25",
+    "hora": "14:01:21",
+    "fecha_hora_completa": "2025-11-25 14:01:21",
+    "texto_placa": "CEE 015",
+    "confianza_ocr": 0.8064948343480061,
+    "confianza_porcentaje": 80,
+    "confianza_deteccion": 0.8814557790756226,
+    "bbox_x1": 74,
+    "bbox_y1": 268,
+    "bbox_x2": 493,
+    "bbox_y2": 446,
+    "imagen_path": "resultados/placas/placa_20251125_140121_913212.jpg",
+    "valores_individuales": [
+      {
+        "texto": "CEE015",
+        "confianza": 0.8064948343480061
+      }
+    ]
+  }
+}

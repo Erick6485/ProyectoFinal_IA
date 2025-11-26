@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-24 19:35:38",
+    "total_detecciones": 0,
+    "frames_procesados": 866,
+    "video_source": "0"
+  },
+  "detecciones": [],
+  "mejor_deteccion": {
+    "numero": 2,
+    "fecha": "2025-11-24",
+    "hora": "19:35:02",
+    "fecha_hora_completa": "2025-11-24 19:35:02",
+    "texto_placa": "HIB 85F HIB 85F HIB 85F",
+    "confianza_ocr": 0.8001122788559716,
+    "confianza_porcentaje": 80,
+    "confianza_deteccion": 0.6651561260223389,
+    "bbox_x1": 273,
+    "bbox_y1": 336,
+    "bbox_x2": 545,
+    "bbox_y2": 452,
+    "imagen_path": "resultados/placas/placa_20251124_193502_225907.jpg",
+    "valores_individuales": [
+      {
+        "texto": "HIB 85F",
+        "confianza": 0.9884508792039267
+      },
+      {
+        "texto": "HIB 85F",
+        "confianza": 0.5345542587986284
+      },
+      {
+        "texto": "HIB 85F",
+        "confianza": 0.8773316985653599
+      }
+    ]
+  }
+}

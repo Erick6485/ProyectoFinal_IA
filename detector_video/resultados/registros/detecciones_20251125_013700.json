@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 01:39:49",
+    "total_detecciones": 0,
+    "frames_procesados": 2220,
+    "video_source": "0"
+  },
+  "detecciones": [],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "01:38:22",
+      "fecha_hora_completa": "2025-11-25 01:38:22",
+      "texto_placa": "NEDELLIY",
+      "confianza_ocr": 0.32101510884370466,
+      "confianza_porcentaje": 32,
+      "confianza_deteccion": 0.6922128200531006,
+      "bbox_x1": 234,
+      "bbox_y1": 262,
+      "bbox_x2": 487,
+      "bbox_y2": 385,
+      "imagen_path": "resultados/placas/placa_20251125_013822_626745.jpg",
+      "valores_individuales": [
+        {
+          "texto": "NEDELLIY",
+          "confianza": 0.32101510884370466
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "01:38:31",
+      "fecha_hora_completa": "2025-11-25 01:38:31",
+      "texto_placa": "MEDELLIY",
+      "confianza_ocr": 0.44292324679775436,
+      "confianza_porcentaje": 44,
+      "confianza_deteccion": 0.8097304701805115,
+      "bbox_x1": 138,
+      "bbox_y1": 133,
+      "bbox_x2": 520,
+      "bbox_y2": 319,
+      "imagen_path": "resultados/placas/placa_20251125_013831_983266.jpg",
+      "valores_individuales": [
+        {
+          "texto": "MEDELLIY",
+          "confianza": 0.44292324679775436
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "01:39:01",
+      "fecha_hora_completa": "2025-11-25 01:39:01",
+      "texto_placa": "DOGDI",
+      "confianza_ocr": 0.5632424266624622,
+      "confianza_porcentaje": 56,
+      "confianza_deteccion": 0.5414761900901794,
+      "bbox_x1": 269,
+      "bbox_y1": 330,
+      "bbox_x2": 437,
+      "bbox_y2": 424,
+      "imagen_path": "resultados/placas/placa_20251125_013901_855478.jpg",
+      "valores_individuales": [
+        {
+          "texto": "DOGDI",
+          "confianza": 0.5632424266624622
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2025-11-25",
+      "hora": "01:39:06",
+      "fecha_hora_completa": "2025-11-25 01:39:06",
+      "texto_placa": "1US23",
+      "confianza_ocr": 0.3154523528990391,
+      "confianza_porcentaje": 31,
+      "confianza_deteccion": 0.8284837007522583,
+      "bbox_x1": 119,
+      "bbox_y1": 93,
+      "bbox_x2": 434,
+      "bbox_y2": 249,
+      "imagen_path": "resultados/placas/placa_20251125_013906_120150.jpg",
+      "valores_individuales": [
+        {
+          "texto": "1US23",
+          "confianza": 0.3154523528990391
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "fecha": "2025-11-25",
+      "hora": "01:39:09",
+      "fecha_hora_completa": "2025-11-25 01:39:09",
+      "texto_placa": "USI23 BOGOTA0C",
+      "confianza_ocr": 0.49404751258366186,
+      "confianza_porcentaje": 49,
+      "confianza_deteccion": 0.8835753202438354,
+      "bbox_x1": 122,
+      "bbox_y1": 128,
+      "bbox_x2": 417,
+      "bbox_y2": 276,
+      "imagen_path": "resultados/placas/placa_20251125_013909_136153.jpg",
+      "valores_individuales": [
+        {
+          "texto": "USI23",
+          "confianza": 0.4049334947219069
+        },
+        {
+          "texto": "BOGOTA0C",
+          "confianza": 0.5831615304454169
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "fecha": "2025-11-25",
+      "hora": "01:39:12",
+      "fecha_hora_completa": "2025-11-25 01:39:12",
+      "texto_placa": "BOGOTA0",
+      "confianza_ocr": 0.5895078463661964,
+      "confianza_porcentaje": 58,
+      "confianza_deteccion": 0.8737859725952148,
+      "bbox_x1": 128,
+      "bbox_y1": 125,
+      "bbox_x2": 428,
+      "bbox_y2": 270,
+      "imagen_path": "resultados/placas/placa_20251125_013912_472031.jpg",
+      "valores_individuales": [
+        {
+          "texto": "BOGOTA0",
+          "confianza": 0.5895078463661964
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "fecha": "2025-11-25",
+      "hora": "01:39:16",
+      "fecha_hora_completa": "2025-11-25 01:39:16",
+      "texto_placa": "BOGOTA",
+      "confianza_ocr": 0.7242770083607504,
+      "confianza_porcentaje": 72,
+      "confianza_deteccion": 0.872329831123352,
+      "bbox_x1": 135,
+      "bbox_y1": 120,
+      "bbox_x2": 435,
+      "bbox_y2": 264,
+      "imagen_path": "resultados/placas/placa_20251125_013916_050818.jpg",
+      "valores_individuales": [
+        {
+          "texto": "BOGOTA",
+          "confianza": 0.7242770083607504
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "fecha": "2025-11-25",
+      "hora": "01:39:19",
+      "fecha_hora_completa": "2025-11-25 01:39:19",
+      "texto_placa": "B0GOTA",
+      "confianza_ocr": 0.5536008482893288,
+      "confianza_porcentaje": 55,
+      "confianza_deteccion": 0.8655285835266113,
+      "bbox_x1": 136,
+      "bbox_y1": 123,
+      "bbox_x2": 427,
+      "bbox_y2": 267,
+      "imagen_path": "resultados/placas/placa_20251125_013919_341686.jpg",
+      "valores_individuales": [
+        {
+          "texto": "B0GOTA",
+          "confianza": 0.5536008482893288
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "fecha": "2025-11-25",
+      "hora": "01:39:35",
+      "fecha_hora_completa": "2025-11-25 01:39:35",
+      "texto_placa": "SOACH",
+      "confianza_ocr": 0.952313444434696,
+      "confianza_porcentaje": 95,
+      "confianza_deteccion": 0.5536108613014221,
+      "bbox_x1": 243,
+      "bbox_y1": 231,
+      "bbox_x2": 512,
+      "bbox_y2": 358,
+      "imagen_path": "resultados/placas/placa_20251125_013935_071155.jpg",
+      "valores_individuales": [
+        {
+          "texto": "SOACH",
+          "confianza": 0.952313444434696
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 9,
+    "fecha": "2025-11-25",
+    "hora": "01:39:35",
+    "fecha_hora_completa": "2025-11-25 01:39:35",
+    "texto_placa": "SOACH",
+    "confianza_ocr": 0.952313444434696,
+    "confianza_porcentaje": 95,
+    "confianza_deteccion": 0.5536108613014221,
+    "bbox_x1": 243,
+    "bbox_y1": 231,
+    "bbox_x2": 512,
+    "bbox_y2": 358,
+    "imagen_path": "resultados/placas/placa_20251125_013935_071155.jpg",
+    "valores_individuales": [
+      {
+        "texto": "SOACH",
+        "confianza": 0.952313444434696
+      }
+    ]
+  }
+}

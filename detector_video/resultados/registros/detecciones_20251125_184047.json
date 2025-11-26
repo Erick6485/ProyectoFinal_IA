@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 18:43:07",
+    "total_detecciones": 4,
+    "frames_procesados": 483,
+    "video_source": "0"
+  },
+  "detecciones": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "18:42:44",
+      "fecha_hora_completa": "2025-11-25 18:42:44",
+      "texto_placa": "HTB 86F",
+      "confianza_ocr": 0.7743000785123658,
+      "confianza_porcentaje": 77,
+      "confianza_deteccion": 0.7899618744850159,
+      "bbox_x1": 60,
+      "bbox_y1": 228,
+      "bbox_x2": 521,
+      "bbox_y2": 426,
+      "imagen_path": "resultados/placas/placa_20251125_184244_076862.jpg",
+      "valores_individuales": [
+        {
+          "texto": "HTB86F",
+          "confianza": 0.7743000785123658
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "18:42:49",
+      "fecha_hora_completa": "2025-11-25 18:42:49",
+      "texto_placa": "ATB 85F",
+      "confianza_ocr": 0.9193920226038178,
+      "confianza_porcentaje": 91,
+      "confianza_deteccion": 0.7962122559547424,
+      "bbox_x1": 87,
+      "bbox_y1": 199,
+      "bbox_x2": 526,
+      "bbox_y2": 407,
+      "imagen_path": "resultados/placas/placa_20251125_184249_650340.jpg",
+      "valores_individuales": [
+        {
+          "texto": "ATB85F",
+          "confianza": 0.9193920226038178
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "18:42:52",
+      "fecha_hora_completa": "2025-11-25 18:42:52",
+      "texto_placa": "HTB 85F",
+      "confianza_ocr": 0.9504548554371595,
+      "confianza_porcentaje": 95,
+      "confianza_deteccion": 0.7882410287857056,
+      "bbox_x1": 76,
+      "bbox_y1": 202,
+      "bbox_x2": 491,
+      "bbox_y2": 388,
+      "imagen_path": "resultados/placas/placa_20251125_184252_711297.jpg",
+      "valores_individuales": [
+        {
+          "texto": "HTB85F",
+          "confianza": 0.9504548554371595
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2025-11-25",
+      "hora": "18:42:55",
+      "fecha_hora_completa": "2025-11-25 18:42:55",
+      "texto_placa": "HTB P85",
+      "confianza_ocr": 0.3850733868163764,
+      "confianza_porcentaje": 38,
+      "confianza_deteccion": 0.7790734171867371,
+      "bbox_x1": 79,
+      "bbox_y1": 192,
+      "bbox_x2": 479,
+      "bbox_y2": 374,
+      "imagen_path": "resultados/placas/placa_20251125_184255_497337.jpg",
+      "valores_individuales": [
+        {
+          "texto": "HTBP85F",
+          "confianza": 0.3850733868163764
+        }
+      ]
+    }
+  ],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "18:42:44",
+      "fecha_hora_completa": "2025-11-25 18:42:44",
+      "texto_placa": "HTB 86F",
+      "confianza_ocr": 0.7743000785123658,
+      "confianza_porcentaje": 77,
+      "confianza_deteccion": 0.7899618744850159,
+      "bbox_x1": 60,
+      "bbox_y1": 228,
+      "bbox_x2": 521,
+      "bbox_y2": 426,
+      "imagen_path": "resultados/placas/placa_20251125_184244_076862.jpg",
+      "valores_individuales": [
+        {
+          "texto": "HTB86F",
+          "confianza": 0.7743000785123658
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "18:42:49",
+      "fecha_hora_completa": "2025-11-25 18:42:49",
+      "texto_placa": "ATB 85F",
+      "confianza_ocr": 0.9193920226038178,
+      "confianza_porcentaje": 91,
+      "confianza_deteccion": 0.7962122559547424,
+      "bbox_x1": 87,
+      "bbox_y1": 199,
+      "bbox_x2": 526,
+      "bbox_y2": 407,
+      "imagen_path": "resultados/placas/placa_20251125_184249_650340.jpg",
+      "valores_individuales": [
+        {
+          "texto": "ATB85F",
+          "confianza": 0.9193920226038178
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "18:42:52",
+      "fecha_hora_completa": "2025-11-25 18:42:52",
+      "texto_placa": "HTB 85F",
+      "confianza_ocr": 0.9504548554371595,
+      "confianza_porcentaje": 95,
+      "confianza_deteccion": 0.7882410287857056,
+      "bbox_x1": 76,
+      "bbox_y1": 202,
+      "bbox_x2": 491,
+      "bbox_y2": 388,
+      "imagen_path": "resultados/placas/placa_20251125_184252_711297.jpg",
+      "valores_individuales": [
+        {
+          "texto": "HTB85F",
+          "confianza": 0.9504548554371595
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2025-11-25",
+      "hora": "18:42:55",
+      "fecha_hora_completa": "2025-11-25 18:42:55",
+      "texto_placa": "HTB P85",
+      "confianza_ocr": 0.3850733868163764,
+      "confianza_porcentaje": 38,
+      "confianza_deteccion": 0.7790734171867371,
+      "bbox_x1": 79,
+      "bbox_y1": 192,
+      "bbox_x2": 479,
+      "bbox_y2": 374,
+      "imagen_path": "resultados/placas/placa_20251125_184255_497337.jpg",
+      "valores_individuales": [
+        {
+          "texto": "HTBP85F",
+          "confianza": 0.3850733868163764
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 3,
+    "fecha": "2025-11-25",
+    "hora": "18:42:52",
+    "fecha_hora_completa": "2025-11-25 18:42:52",
+    "texto_placa": "HTB 85F",
+    "confianza_ocr": 0.9504548554371595,
+    "confianza_porcentaje": 95,
+    "confianza_deteccion": 0.7882410287857056,
+    "bbox_x1": 76,
+    "bbox_y1": 202,
+    "bbox_x2": 491,
+    "bbox_y2": 388,
+    "imagen_path": "resultados/placas/placa_20251125_184252_711297.jpg",
+    "valores_individuales": [
+      {
+        "texto": "HTB85F",
+        "confianza": 0.9504548554371595
+      }
+    ]
+  }
+}

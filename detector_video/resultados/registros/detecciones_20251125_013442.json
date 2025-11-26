@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 01:36:01",
+    "total_detecciones": 0,
+    "frames_procesados": 238,
+    "video_source": "C:\\Users\\diego\\OneDrive\\Escritorio\\UNI\\semestre 7\\Inteligencia Artificial\\Dectección de placas\\detector_video\\resultados\\videos_procesados\\output_20251124_012027.mp4"
+  },
+  "detecciones": [],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "01:35:31",
+      "fecha_hora_completa": "2025-11-25 01:35:31",
+      "texto_placa": "JIVT",
+      "confianza_ocr": 0.26142770051956177,
+      "confianza_porcentaje": 26,
+      "confianza_deteccion": 0.6159864664077759,
+      "bbox_x1": 561,
+      "bbox_y1": 215,
+      "bbox_x2": 608,
+      "bbox_y2": 239,
+      "imagen_path": "resultados/placas/placa_20251125_013531_671421.jpg",
+      "valores_individuales": [
+        {
+          "texto": "JIVT",
+          "confianza": 0.26142770051956177
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "01:35:35",
+      "fecha_hora_completa": "2025-11-25 01:35:35",
+      "texto_placa": "01779",
+      "confianza_ocr": 0.531864641082552,
+      "confianza_porcentaje": 53,
+      "confianza_deteccion": 0.7958524823188782,
+      "bbox_x1": 675,
+      "bbox_y1": 222,
+      "bbox_x2": 732,
+      "bbox_y2": 252,
+      "imagen_path": "resultados/placas/placa_20251125_013535_390285.jpg",
+      "valores_individuales": [
+        {
+          "texto": "01779",
+          "confianza": 0.531864641082552
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 2,
+    "fecha": "2025-11-25",
+    "hora": "01:35:35",
+    "fecha_hora_completa": "2025-11-25 01:35:35",
+    "texto_placa": "01779",
+    "confianza_ocr": 0.531864641082552,
+    "confianza_porcentaje": 53,
+    "confianza_deteccion": 0.7958524823188782,
+    "bbox_x1": 675,
+    "bbox_y1": 222,
+    "bbox_x2": 732,
+    "bbox_y2": 252,
+    "imagen_path": "resultados/placas/placa_20251125_013535_390285.jpg",
+    "valores_individuales": [
+      {
+        "texto": "01779",
+        "confianza": 0.531864641082552
+      }
+    ]
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "metadata": {
+    "fecha_procesamiento": "2025-11-25 13:45:44",
+    "total_detecciones": 11,
+    "frames_procesados": 1088,
+    "video_source": "0"
+  },
+  "detecciones": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "13:44:03",
+      "fecha_hora_completa": "2025-11-25 13:44:03",
+      "texto_placa": "11S 125",
+      "confianza_ocr": 0.2591152092202687,
+      "confianza_porcentaje": 25,
+      "confianza_deteccion": 0.5933690071105957,
+      "bbox_x1": 230,
+      "bbox_y1": 178,
+      "bbox_x2": 385,
+      "bbox_y2": 253,
+      "imagen_path": "resultados/placas/placa_20251125_134403_375416.jpg",
+      "valores_individuales": [
+        {
+          "texto": "11S125",
+          "confianza": 0.2591152092202687
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "13:44:11",
+      "fecha_hora_completa": "2025-11-25 13:44:11",
+      "texto_placa": "IUS 122",
+      "confianza_ocr": 0.3452922175843804,
+      "confianza_porcentaje": 34,
+      "confianza_deteccion": 0.6159186363220215,
+      "bbox_x1": 132,
+      "bbox_y1": 209,
+      "bbox_x2": 319,
+      "bbox_y2": 308,
+      "imagen_path": "resultados/placas/placa_20251125_134411_740649.jpg",
+      "valores_individuales": [
+        {
+          "texto": "IUS122",
+          "confianza": 0.3452922175843804
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "13:44:15",
+      "fecha_hora_completa": "2025-11-25 13:44:15",
+      "texto_placa": "17S 123",
+      "confianza_ocr": 0.34891628632364075,
+      "confianza_porcentaje": 34,
+      "confianza_deteccion": 0.8927797675132751,
+      "bbox_x1": 131,
+      "bbox_y1": 215,
+      "bbox_x2": 383,
+      "bbox_y2": 341,
+      "imagen_path": "resultados/placas/placa_20251125_134415_102338.jpg",
+      "valores_individuales": [
+        {
+          "texto": "17S123",
+          "confianza": 0.34891628632364075
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2025-11-25",
+      "hora": "13:44:16",
+      "fecha_hora_completa": "2025-11-25 13:44:16",
+      "texto_placa": "17S 125",
+      "confianza_ocr": 0.33389024978902504,
+      "confianza_porcentaje": 33,
+      "confianza_deteccion": 0.8959075212478638,
+      "bbox_x1": 114,
+      "bbox_y1": 213,
+      "bbox_x2": 372,
+      "bbox_y2": 342,
+      "imagen_path": "resultados/placas/placa_20251125_134416_977858.jpg",
+      "valores_individuales": [
+        {
+          "texto": "17S125",
+          "confianza": 0.33389024978902504
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "fecha": "2025-11-25",
+      "hora": "13:44:19",
+      "fecha_hora_completa": "2025-11-25 13:44:19",
+      "texto_placa": "77S 723",
+      "confianza_ocr": 0.3073232264938337,
+      "confianza_porcentaje": 30,
+      "confianza_deteccion": 0.8982343673706055,
+      "bbox_x1": 119,
+      "bbox_y1": 215,
+      "bbox_x2": 372,
+      "bbox_y2": 345,
+      "imagen_path": "resultados/placas/placa_20251125_134419_065598.jpg",
+      "valores_individuales": [
+        {
+          "texto": "77S723",
+          "confianza": 0.3073232264938337
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "fecha": "2025-11-25",
+      "hora": "13:44:31",
+      "fecha_hora_completa": "2025-11-25 13:44:31",
+      "texto_placa": "I1S 193",
+      "confianza_ocr": 0.355300783010263,
+      "confianza_porcentaje": 35,
+      "confianza_deteccion": 0.9032549858093262,
+      "bbox_x1": 108,
+      "bbox_y1": 208,
+      "bbox_x2": 437,
+      "bbox_y2": 369,
+      "imagen_path": "resultados/placas/placa_20251125_134431_510927.jpg",
+      "valores_individuales": [
+        {
+          "texto": "I1S193",
+          "confianza": 0.355300783010263
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "fecha": "2025-11-25",
+      "hora": "13:44:41",
+      "fecha_hora_completa": "2025-11-25 13:44:41",
+      "texto_placa": "177 512",
+      "confianza_ocr": 0.4257926001158579,
+      "confianza_porcentaje": 42,
+      "confianza_deteccion": 0.8916181921958923,
+      "bbox_x1": 65,
+      "bbox_y1": 138,
+      "bbox_x2": 340,
+      "bbox_y2": 278,
+      "imagen_path": "resultados/placas/placa_20251125_134441_142086.jpg",
+      "valores_individuales": [
+        {
+          "texto": "1775123",
+          "confianza": 0.4257926001158579
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "fecha": "2025-11-25",
+      "hora": "13:44:42",
+      "fecha_hora_completa": "2025-11-25 13:44:42",
+      "texto_placa": "IIS 125",
+      "confianza_ocr": 0.8121662932079738,
+      "confianza_porcentaje": 81,
+      "confianza_deteccion": 0.8985201120376587,
+      "bbox_x1": 53,
+      "bbox_y1": 133,
+      "bbox_x2": 341,
+      "bbox_y2": 276,
+      "imagen_path": "resultados/placas/placa_20251125_134442_967589.jpg",
+      "valores_individuales": [
+        {
+          "texto": "IIS125",
+          "confianza": 0.8121662932079738
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "fecha": "2025-11-25",
+      "hora": "13:44:44",
+      "fecha_hora_completa": "2025-11-25 13:44:44",
+      "texto_placa": "171 572",
+      "confianza_ocr": 0.270938234934006,
+      "confianza_porcentaje": 27,
+      "confianza_deteccion": 0.8833281397819519,
+      "bbox_x1": 49,
+      "bbox_y1": 130,
+      "bbox_x2": 333,
+      "bbox_y2": 268,
+      "imagen_path": "resultados/placas/placa_20251125_134444_714900.jpg",
+      "valores_individuales": [
+        {
+          "texto": "1715723",
+          "confianza": 0.270938234934006
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "fecha": "2025-11-25",
+      "hora": "13:44:48",
+      "fecha_hora_completa": "2025-11-25 13:44:48",
+      "texto_placa": "1TS 123",
+      "confianza_ocr": 0.29473986539569014,
+      "confianza_porcentaje": 29,
+      "confianza_deteccion": 0.7923564910888672,
+      "bbox_x1": 4,
+      "bbox_y1": 117,
+      "bbox_x2": 262,
+      "bbox_y2": 244,
+      "imagen_path": "resultados/placas/placa_20251125_134448_751707.jpg",
+      "valores_individuales": [
+        {
+          "texto": "1TS123",
+          "confianza": 0.29473986539569014
+        }
+      ]
+    },
+    {
+      "numero": 11,
+      "fecha": "2025-11-25",
+      "hora": "13:44:51",
+      "fecha_hora_completa": "2025-11-25 13:44:51",
+      "texto_placa": "VIS 123",
+      "confianza_ocr": 0.6506422402312462,
+      "confianza_porcentaje": 65,
+      "confianza_deteccion": 0.8976097702980042,
+      "bbox_x1": 104,
+      "bbox_y1": 171,
+      "bbox_x2": 452,
+      "bbox_y2": 353,
+      "imagen_path": "resultados/placas/placa_20251125_134451_567743.jpg",
+      "valores_individuales": [
+        {
+          "texto": "VIS123",
+          "confianza": 0.6506422402312462
+        }
+      ]
+    }
+  ],
+  "mejores_detecciones_por_placa": [
+    {
+      "numero": 1,
+      "fecha": "2025-11-25",
+      "hora": "13:44:03",
+      "fecha_hora_completa": "2025-11-25 13:44:03",
+      "texto_placa": "11S 125",
+      "confianza_ocr": 0.2591152092202687,
+      "confianza_porcentaje": 25,
+      "confianza_deteccion": 0.5933690071105957,
+      "bbox_x1": 230,
+      "bbox_y1": 178,
+      "bbox_x2": 385,
+      "bbox_y2": 253,
+      "imagen_path": "resultados/placas/placa_20251125_134403_375416.jpg",
+      "valores_individuales": [
+        {
+          "texto": "11S125",
+          "confianza": 0.2591152092202687
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "fecha": "2025-11-25",
+      "hora": "13:44:11",
+      "fecha_hora_completa": "2025-11-25 13:44:11",
+      "texto_placa": "IUS 122",
+      "confianza_ocr": 0.3452922175843804,
+      "confianza_porcentaje": 34,
+      "confianza_deteccion": 0.6159186363220215,
+      "bbox_x1": 132,
+      "bbox_y1": 209,
+      "bbox_x2": 319,
+      "bbox_y2": 308,
+      "imagen_path": "resultados/placas/placa_20251125_134411_740649.jpg",
+      "valores_individuales": [
+        {
+          "texto": "IUS122",
+          "confianza": 0.3452922175843804
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "fecha": "2025-11-25",
+      "hora": "13:44:15",
+      "fecha_hora_completa": "2025-11-25 13:44:15",
+      "texto_placa": "17S 123",
+      "confianza_ocr": 0.34891628632364075,
+      "confianza_porcentaje": 34,
+      "confianza_deteccion": 0.8927797675132751,
+      "bbox_x1": 131,
+      "bbox_y1": 215,
+      "bbox_x2": 383,
+      "bbox_y2": 341,
+      "imagen_path": "resultados/placas/placa_20251125_134415_102338.jpg",
+      "valores_individuales": [
+        {
+          "texto": "17S123",
+          "confianza": 0.34891628632364075
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "fecha": "2025-11-25",
+      "hora": "13:44:16",
+      "fecha_hora_completa": "2025-11-25 13:44:16",
+      "texto_placa": "17S 125",
+      "confianza_ocr": 0.33389024978902504,
+      "confianza_porcentaje": 33,
+      "confianza_deteccion": 0.8959075212478638,
+      "bbox_x1": 114,
+      "bbox_y1": 213,
+      "bbox_x2": 372,
+      "bbox_y2": 342,
+      "imagen_path": "resultados/placas/placa_20251125_134416_977858.jpg",
+      "valores_individuales": [
+        {
+          "texto": "17S125",
+          "confianza": 0.33389024978902504
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "fecha": "2025-11-25",
+      "hora": "13:44:19",
+      "fecha_hora_completa": "2025-11-25 13:44:19",
+      "texto_placa": "77S 723",
+      "confianza_ocr": 0.3073232264938337,
+      "confianza_porcentaje": 30,
+      "confianza_deteccion": 0.8982343673706055,
+      "bbox_x1": 119,
+      "bbox_y1": 215,
+      "bbox_x2": 372,
+      "bbox_y2": 345,
+      "imagen_path": "resultados/placas/placa_20251125_134419_065598.jpg",
+      "valores_individuales": [
+        {
+          "texto": "77S723",
+          "confianza": 0.3073232264938337
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "fecha": "2025-11-25",
+      "hora": "13:44:31",
+      "fecha_hora_completa": "2025-11-25 13:44:31",
+      "texto_placa": "I1S 193",
+      "confianza_ocr": 0.355300783010263,
+      "confianza_porcentaje": 35,
+      "confianza_deteccion": 0.9032549858093262,
+      "bbox_x1": 108,
+      "bbox_y1": 208,
+      "bbox_x2": 437,
+      "bbox_y2": 369,
+      "imagen_path": "resultados/placas/placa_20251125_134431_510927.jpg",
+      "valores_individuales": [
+        {
+          "texto": "I1S193",
+          "confianza": 0.355300783010263
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "fecha": "2025-11-25",
+      "hora": "13:44:41",
+      "fecha_hora_completa": "2025-11-25 13:44:41",
+      "texto_placa": "177 512",
+      "confianza_ocr": 0.4257926001158579,
+      "confianza_porcentaje": 42,
+      "confianza_deteccion": 0.8916181921958923,
+      "bbox_x1": 65,
+      "bbox_y1": 138,
+      "bbox_x2": 340,
+      "bbox_y2": 278,
+      "imagen_path": "resultados/placas/placa_20251125_134441_142086.jpg",
+      "valores_individuales": [
+        {
+          "texto": "1775123",
+          "confianza": 0.4257926001158579
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "fecha": "2025-11-25",
+      "hora": "13:44:42",
+      "fecha_hora_completa": "2025-11-25 13:44:42",
+      "texto_placa": "IIS 125",
+      "confianza_ocr": 0.8121662932079738,
+      "confianza_porcentaje": 81,
+      "confianza_deteccion": 0.8985201120376587,
+      "bbox_x1": 53,
+      "bbox_y1": 133,
+      "bbox_x2": 341,
+      "bbox_y2": 276,
+      "imagen_path": "resultados/placas/placa_20251125_134442_967589.jpg",
+      "valores_individuales": [
+        {
+          "texto": "IIS125",
+          "confianza": 0.8121662932079738
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "fecha": "2025-11-25",
+      "hora": "13:44:44",
+      "fecha_hora_completa": "2025-11-25 13:44:44",
+      "texto_placa": "171 572",
+      "confianza_ocr": 0.270938234934006,
+      "confianza_porcentaje": 27,
+      "confianza_deteccion": 0.8833281397819519,
+      "bbox_x1": 49,
+      "bbox_y1": 130,
+      "bbox_x2": 333,
+      "bbox_y2": 268,
+      "imagen_path": "resultados/placas/placa_20251125_134444_714900.jpg",
+      "valores_individuales": [
+        {
+          "texto": "1715723",
+          "confianza": 0.270938234934006
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "fecha": "2025-11-25",
+      "hora": "13:44:48",
+      "fecha_hora_completa": "2025-11-25 13:44:48",
+      "texto_placa": "1TS 123",
+      "confianza_ocr": 0.29473986539569014,
+      "confianza_porcentaje": 29,
+      "confianza_deteccion": 0.7923564910888672,
+      "bbox_x1": 4,
+      "bbox_y1": 117,
+      "bbox_x2": 262,
+      "bbox_y2": 244,
+      "imagen_path": "resultados/placas/placa_20251125_134448_751707.jpg",
+      "valores_individuales": [
+        {
+          "texto": "1TS123",
+          "confianza": 0.29473986539569014
+        }
+      ]
+    },
+    {
+      "numero": 11,
+      "fecha": "2025-11-25",
+      "hora": "13:44:51",
+      "fecha_hora_completa": "2025-11-25 13:44:51",
+      "texto_placa": "VIS 123",
+      "confianza_ocr": 0.6506422402312462,
+      "confianza_porcentaje": 65,
+      "confianza_deteccion": 0.8976097702980042,
+      "bbox_x1": 104,
+      "bbox_y1": 171,
+      "bbox_x2": 452,
+      "bbox_y2": 353,
+      "imagen_path": "resultados/placas/placa_20251125_134451_567743.jpg",
+      "valores_individuales": [
+        {
+          "texto": "VIS123",
+          "confianza": 0.6506422402312462
+        }
+      ]
+    }
+  ],
+  "mejor_deteccion": {
+    "numero": 8,
+    "fecha": "2025-11-25",
+    "hora": "13:44:42",
+    "fecha_hora_completa": "2025-11-25 13:44:42",
+    "texto_placa": "IIS 125",
+    "confianza_ocr": 0.8121662932079738,
+    "confianza_porcentaje": 81,
+    "confianza_deteccion": 0.8985201120376587,
+    "bbox_x1": 53,
+    "bbox_y1": 133,
+    "bbox_x2": 341,
+    "bbox_y2": 276,
+    "imagen_path": "resultados/placas/placa_20251125_134442_967589.jpg",
+    "valores_individuales": [
+      {
+        "texto": "IIS125",
+        "confianza": 0.8121662932079738
+      }
+    ]
+  }
+}
